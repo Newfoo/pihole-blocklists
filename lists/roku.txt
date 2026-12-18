@@ -8,6 +8,7 @@ p.ads.roku.com
 ads.roku.com
 admeasurement.roku.com
 p.ravm.tv
+identity.ads.roku.com
 
 # Additional Roku tracking and content-related domains
 track.sr.roku.com
