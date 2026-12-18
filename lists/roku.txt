@@ -1,7 +1,14 @@
-# Roku advertising domains
-# Custom Pi-hole blocklist
+# Roku Advertising Blocklist
+# Custom domains blocked by Pi-hole
+# One domain per line
 
+# Roku home screen and advertising
 display.ravm.tv
 p.ads.roku.com
 ads.roku.com
 admeasurement.roku.com
+
+# Additional Roku tracking and content-related domains
+track.sr.roku.com
+bif.sr.roku.com
+traces.sr.roku.com
