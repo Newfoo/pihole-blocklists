@@ -16,6 +16,6 @@ bif.sr.roku.com
 traces.sr.roku.com
 
 # Testing (branch: test-roku-domains)
-images.sr.roku.com
+# images.sr.roku.com
 us-service.acr.roku.com
 brewster.logs.roku.com
