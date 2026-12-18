@@ -14,3 +14,5 @@ identity.ads.roku.com
 track.sr.roku.com
 bif.sr.roku.com
 traces.sr.roku.com
+us-service.acr.roku.com
+brewster.logs.roku.com
