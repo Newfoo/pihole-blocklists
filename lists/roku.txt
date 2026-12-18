@@ -7,6 +7,7 @@ display.ravm.tv
 p.ads.roku.com
 ads.roku.com
 admeasurement.roku.com
+p.ravm.tv
 
 # Additional Roku tracking and content-related domains
 track.sr.roku.com
